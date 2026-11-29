@@ -6858,7 +6858,7 @@ FF01FF0101010100:Unlocked Party 2nd
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>8 Bytes</VariableType>
-              <Address>_charfinder+0x36E7C-0x9FB0-0x15F</Address>
+              <Address>_charfinder+0x36E7C-0xAFA8-0x15F</Address>
             </CheatEntry>
             <CheatEntry>
               <ID>91</ID>
@@ -6869,7 +6869,7 @@ FF01FF0101010100:Unlocked Party 2nd
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>8 Bytes</VariableType>
-              <Address>_charfinder+0x36E7C-0x8FB8-0x15F</Address>
+              <Address>_charfinder+0x36E7C-0x9FB0-0x15F</Address>
             </CheatEntry>
             <CheatEntry>
               <ID>90</ID>
@@ -6881,7 +6881,7 @@ FF01FF0101010100:Unlocked Party 2nd
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>8 Bytes</VariableType>
-              <Address>_charfinder+0x36E7C-0x7FC0-0x15F</Address>
+              <Address>_charfinder+0x36E7C-0x8FB8-0x15F</Address>
             </CheatEntry>
             <CheatEntry>
               <ID>89</ID>
@@ -6892,7 +6892,7 @@ FF01FF0101010100:Unlocked Party 2nd
               <ShowAsHex>1</ShowAsHex>
               <ShowAsSigned>0</ShowAsSigned>
               <VariableType>8 Bytes</VariableType>
-              <Address>_charfinder+0x36E7C-0x6FC8-0x15F</Address>
+              <Address>_charfinder+0x36E7C-0x7FC0-0x15F</Address>
             </CheatEntry>
             <CheatEntry>
               <ID>88</ID>
@@ -6995,14 +6995,5 @@ FF01FF0101010100:Unlocked Party 2nd
       </CheatEntries>
     </CheatEntry>
   </CheatEntries>
-  <UserdefinedSymbols>
-    <SymbolEntry>
-      <Name>item</Name>
-      <Address>54DE0000</Address>
-    </SymbolEntry>
-    <SymbolEntry>
-      <Name>monster</Name>
-      <Address>54DE0010</Address>
-    </SymbolEntry>
-  </UserdefinedSymbols>
+  <UserdefinedSymbols/>
 </CheatTable>
