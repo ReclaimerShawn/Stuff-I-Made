@@ -16792,11 +16792,323 @@ mov [esp+3C],ecx
         </CheatEntry>
       </CheatEntries>
     </CheatEntry>
+    <CheatEntry>
+      <ID>70</ID>
+      <Description>"Character Editor"</Description>
+      <Options moHideChildren="1"/>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+aobscan(charfinder, FF 77 68 69 74 65 5F 30 30 30 30 30 30 32)
+label(_charfinder)
+registersymbol(_charfinder)
+
+charfinder:
+_charfinder:
+
+[DISABLE]
+unregistersymbol(_charfinder)
+
+</AssemblerScript>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>71</ID>
+          <Description>"Character 1 ID 1"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+03:Hope
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC8-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>72</ID>
+          <Description>"Character 1 ID 2"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+03:Hope
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC8+0x1C-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>73</ID>
+          <Description>"Character 1 ID 3"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+03:Hope
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC8+0x28-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>74</ID>
+          <Description>"Character 1 ID 4"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+03:Hope
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC8+0x34-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>75</ID>
+          <Description>"Character 2 ID 1"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+02:Gadot
+03:Hope
+04:Lebreau
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC4-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>76</ID>
+          <Description>"Character 2 ID 2"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+02:Gadot
+03:Hope
+04:Lebreau
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC4+1C-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>77</ID>
+          <Description>"Character 2 ID 3"</Description>
+          <DropDownList ReadOnly="1" DescriptionOnly="1">01:Fang
+02:Gadot
+03:Hope
+04:Lebreau
+05:Lightning (Etro)
+07:Lightning
+08:Mog
+09:Noel
+0A:Sazh
+0C:Serah
+0D:Snow
+0E:Vanille
+</DropDownList>
+          <ShowAsHex>1</ShowAsHex>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>_charfinder-0xDC4+0x28-0x15F</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>78</ID>
+          <Description>"Character Flags"</Description>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>82</ID>
+              <Description>"Fang Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x9FB0-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>91</ID>
+              <Description>"Gadot Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FF00FF00FFFF:Locked
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x8FB8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>90</ID>
+              <Description>"Hope Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x7FC0-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>89</ID>
+              <Description>"Lebreau Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FF00FF00FFFF:Locked
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x6FC8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>88</ID>
+              <Description>"Lightning (Etro) Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FF00FF00FFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x6FC8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>87</ID>
+              <Description>"Lightning Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x4FD8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>86</ID>
+              <Description>"Mog Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FF0202FFFF00:Default
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x3FE0-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>81</ID>
+              <Description>"Noel Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FFFFFFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x2FE8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>83</ID>
+              <Description>"Sazh Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x1FF0-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>80</ID>
+              <Description>"Serah Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FFFFFFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>84</ID>
+              <Description>"Snow Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C+0xFF8-0x15F</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>85</ID>
+              <Description>"Vanille Flags"</Description>
+              <DropDownList ReadOnly="1" DescriptionOnly="1">FF01FFFFFFFFFFFF:Locked
+FF01FF0000000000:Unlocked Party 1st
+FF01FF0101010100:Unlocked Party 2nd
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>8 Bytes</VariableType>
+              <Address>_charfinder+0x36E7C+0x1FF0-0x15F</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
   </CheatEntries>
   <UserdefinedSymbols>
     <SymbolEntry>
+      <Name>item</Name>
+      <Address>54DE0000</Address>
+    </SymbolEntry>
+    <SymbolEntry>
       <Name>monster</Name>
-      <Address>5CFC0000</Address>
+      <Address>54DE0010</Address>
     </SymbolEntry>
   </UserdefinedSymbols>
 </CheatTable>
